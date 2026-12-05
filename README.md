@@ -36,6 +36,10 @@ Hi 我是马多灵（Alice），machiwhale studio 主理人，长期探索 **AI 
 全球的创始人、研究者，正用自己的时间、精力、金钱和知识，在模型侧、产业侧、应用侧做一线探索。他们的一手访谈里，有最值得挖的判断和洞察。
 - [**ai-founder-signals**](https://github.com/isalicema/ai-founder-signals) — AI 创始人一手访谈探测器，每天扫描多个全球信源
 
+### 面对生活中真实具体的遗憾，能否借助 Agent 做出解决问题的工具？
+- [**看展备忘录（Gallery Memo）**](https://github.com/isalicema/gallery-memo) — 把看展拍下的几百张照片还原成一件件作品：拉直画作、本地识读展签、整理成私人图录。机器给归组建议，人来确认
+- [**pixel-sphere-revival**](https://github.com/isalicema/pixel-sphere-revival) — 把 Pixel 相机不再提供的 360° 全景球拍摄，做成一款打开就能拍的单用途相机（只发布补丁，不发布 APK）
+
 ---
 
 每个项目背后的来龙去脉，在 [machiwhale.com/products](https://machiwhale.com/products)。
